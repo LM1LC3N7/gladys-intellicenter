@@ -52,3 +52,5 @@ IntelliCenter integration (GPL-3.0).
 
 `test/kit/` holds files of gladys-testkit (Apache-2.0), used by the tests
 only (not in the image).
+
+Pentair and its logo are trademarks of Pentair. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pentair.

@@ -165,3 +165,5 @@ panneau répond à l'adresse, ou si un arrêt a été cliqué entre-temps.
   dans cette version.
 - L'application Pentair, l'écran du panneau et ses programmes peuvent aussi
   le piloter : la dernière écriture gagne.
+
+Pentair et son logo sont des marques de Pentair. Cette intégration est non officielle, sans lien avec Pentair ni approuvée par Pentair.

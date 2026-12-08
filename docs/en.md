@@ -154,3 +154,5 @@ stop was clicked meanwhile.
   schedules are read only or absent in this version.
 - The Pentair app, the screen of the panel and its schedules may drive it
   too: the last write wins.
+
+Pentair and its logo are trademarks of Pentair. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pentair.

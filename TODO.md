@@ -205,3 +205,4 @@ up to date at the end of every milestone.
   `followPanel`.
 - r4 m2 (`src/app.js:2068`): with HTMODE unreadable, the click answer says "still heating" while the status
   says "unreadable".
+- 2026-12-08 — Logo: forbidden; https://www.pentair.com/en-us/legal/terms-of-use.html (section 3 prohibits copying, using or publishing the company's marks and logos without the permitted exceptions; no brand kit or press page found); holder read at https://www.pentair.com/en-us/legal/registrations.html (marks owned by Pentair, no legal entity named there; the terms say Pentair plc or affiliates); trademark notice added.

@@ -74,3 +74,5 @@ behind a real loopback TCP server on the real clock sped up 20 times.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+Pentair and its logo are trademarks of Pentair. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pentair.
